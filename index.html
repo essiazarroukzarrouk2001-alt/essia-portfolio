@@ -321,7 +321,7 @@ footer .fn{color:#fff;font-weight:700}
     <a href="#profile">Profile</a>
     <a href="#portfolio">Portfolio</a>
     <a href="Personal Page.html">Personal</a>
-    <a href="Essia Zarrouk Resume.html" download>Resume ↓</a>
+    <a href="Essia Zarrouk Resume.html">Resume</a>
   </div>
   <div class="nav-contact"><a href="#contact">Contact ↗</a></div>
 </nav>
@@ -366,11 +366,11 @@ footer .fn{color:#fff;font-weight:700}
       <span class="sec-num">[ 01 ]</span>
       <span class="sec-lbl">Profile</span>
     </div>
-    <p style="font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#C6FF00;margin-bottom:32px"><a href="Personal Page.html" style="color:#C6FF00;border-bottom:1px solid #C6FF00;padding-bottom:2px">Click here</a> to see my education and work experience.</p>
+    <p style="font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#C6FF00;margin-bottom:32px"><a href="About Me.html#education" style="color:#C6FF00;border-bottom:1px solid #C6FF00;padding-bottom:2px">Click here</a> to see my education and work experience.</p>
     <div class="profile-layout">
       <div class="profile-side reveal">
         <div class="profile-side-num">01</div>
-        <a href="Personal Page.html" class="cta">Go to profile <span class="arr">↗</span></a>
+        <a href="About Me.html" class="cta">Go to profile <span class="arr">↗</span></a>
       </div>
       <div class="profile-text reveal" style="transition-delay:.1s">
         <div class="profile-role-title">Product Marketing Manager · Positioning, Launches &amp; Go-to-Market</div>
@@ -498,11 +498,11 @@ footer .fn{color:#fff;font-weight:700}
     <div class="contact-channels reveal" style="transition-delay:.14s">
       <div>
         <div class="ch-label">Email</div>
-        <div class="ch-val">essiazarrouk.zarrouk2001@gmail.com</div>
+        <a class="ch-val" href="mailto:essiazarrouk.zarrouk2001@gmail.com" style="display:block">essiazarrouk.zarrouk2001@gmail.com</a>
       </div>
       <div>
         <div class="ch-label">LinkedIn</div>
-        <div class="ch-val">/in/essia-zarrouk</div>
+        <a class="ch-val" href="https://www.linkedin.com/in/essia-zarrouk" target="_blank" rel="noopener" style="display:block">/in/essia-zarrouk ↗</a>
       </div>
     </div>
   </div>
@@ -550,7 +550,7 @@ window.addEventListener('DOMContentLoaded', () => {
   // contact
   const chs=document.querySelectorAll('.ch-val');
   if(chs[0]&&E.email)     chs[0].textContent=E.email;
-  if(chs[1]&&E.linkedin)  chs[1].textContent=E.linkedin;
+  if(chs[1]&&E.linkedin)  chs[1].textContent=E.linkedin+' ↗';
   // footer
   const fn=document.querySelector('.fn'); if(fn&&E.name) fn.textContent=E.name;
 });
